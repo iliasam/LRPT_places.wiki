@@ -1,8 +1,12 @@
 Welcome to the LRPT_places wiki!
 
-LRPT places - utility for drawing marks at LRPT images, received from Meteor satellites.
+LRPT places - utility for drawing marks at LRPT images, received from METEOR satellites.  
+Marks locations must be stored in points1.kml file, you can add them by yourself.  
+
+***
 
 Программа для накладывания меток городов на LRPT снимки, получаемые со спутников METEOR.  
+Координаты меток хранятся в файле points1.kml, новые метки туда можно добавить самостоятельно.
   
 Видео c описанием использования программы (не мое):  
 https://www.youtube.com/watch?v=l0zNisbvw1Q
